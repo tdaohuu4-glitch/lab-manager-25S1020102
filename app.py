@@ -17,7 +17,6 @@ def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
     - Tra ve True hoac False.
     """
     for tb in thiet_bi:
-    for tb in thiet_bi:
         if tb["ma"] == ma_tb:
             if tb["nguoi_muon"] is not None:
                 return False
