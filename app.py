@@ -9,6 +9,14 @@ thiet_bi = [
 
 
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
+    """
+    Chuc nang muon thiet bi:
+    - Kiem tra ma thiet bi.
+    - Kiem tra tinh trang dang muon.
+    - Luu ma sinh vien va so ngay muon.
+    - Tra ve True hoac False.
+    """
+    for tb in thiet_bi:
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
             if tb["nguoi_muon"] is not None:
